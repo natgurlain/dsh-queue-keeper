@@ -1,0 +1,12 @@
+# Queued messages survive a stop of DeepSeek Harness.
+#
+# `dsh plugin add` registers this package's `dsh.bundle` manifest, so the
+# plugin mounts without an extra command-line option. The README lists every
+# setting.
+
+- insert:
+    - id: queue-keeper
+      name: '@natgurlain/dsh-queue-keeper'
+      config:
+        restore: queue
+        keepDays: 30
