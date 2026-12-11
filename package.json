@@ -1,7 +1,7 @@
 {
   "name": "@natgurlain/dsh-queue-keeper",
   "description": "Queued messages survive DeepSeek Harness restarts: the queue DSH drops when it stops is put back when the conversation returns",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Nat Gurlain",
   "license": "MIT",
   "homepage": "https://github.com/natgurlain/dsh-queue-keeper#readme",
@@ -24,7 +24,7 @@
   "packageManager": "pnpm@11.7.0",
   "engines": {
     "node": ">=24.9.0",
-    "dsh": ">=0.2.3-alpha.4 <0.3.0-0"
+    "dsh": ">=0.2.3-alpha.4 <0.4.0-0"
   },
   "dsh": {
     "manifestVersion": 1,
